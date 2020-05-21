@@ -1,4 +1,4 @@
-## Data streams used in the given paper
+## Data sets used in the given paper
 
 ### Real world data sets
 * Weather
