@@ -1,4 +1,4 @@
-## Data streams reported in the given paper
+## Data streams used in the given paper
 
 ### Real world data sets
 * Weather
@@ -13,4 +13,4 @@
 ## More data sets
 * TODO_1
 * TODO_2
-* TODO_2
+* TODO_3
