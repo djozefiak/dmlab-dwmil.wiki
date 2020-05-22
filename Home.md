@@ -3,6 +3,7 @@
 * [[Competitors for DWMIL]]
 * [[Performance metrics for imbalanced streaming data sets]]
 
-## Overview
+## Part 1: Dataset understanding
 
-## Overview
+## Part 2: Paper implementation
+[...]
