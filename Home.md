@@ -5,6 +5,7 @@
 
 ## Part 1: Dataset understanding
 * [[Structure of the data set: Weather]]
+* [[Analysis of the data set: Weather]]
 
 ## Part 2: Paper implementation
 [...]
