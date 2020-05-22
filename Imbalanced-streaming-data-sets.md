@@ -8,7 +8,6 @@
 * **Hyper Plane**: contains gradually changing decision hyperplane concepts
 * **Checkerboard**: nonlinear XOR classification problem
 
-## Further data sets
-* [...]
-* [...]
-* [...]
+## [Further data sets](https://moa.cms.waikato.ac.nz/datasets/)
+* **Forest Covertype**: contains the cover type for 30 x 30 meter forest cells, with 581,012 instances and 54 attributes
+* **Poker Hand**: consists of 1,000,000 instances, where each instance represents a hand having five poker playing cards, each card is described by the attributes suit and rank
