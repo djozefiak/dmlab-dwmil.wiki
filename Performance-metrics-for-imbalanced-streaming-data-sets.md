@@ -1,3 +1,5 @@
-## Performance metrics for imbalanced streaming data sets
-* Geometric Mean (G-Mean)
-* Area Under Curve (AUC)
+## Geometric Mean (G-Mean)
+TODO
+
+## Area Under Curve (AUC)
+TODO
