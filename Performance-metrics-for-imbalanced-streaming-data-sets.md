@@ -1,5 +1,34 @@
-## Geometric Mean (G-Mean)
-[...]
+## F1-Score
+* measure of a test's accuracy
+* considers both the **Precision** and the **Recall** to compute the score
 
-## Area Under Curve (AUC)
-[...]
+![precision]
+
+![recall]
+
+![f1]
+
+## Geometric Mean (G-Mean)
+* Geometric Mean is defined as the n-th root of the product of n numbers
+* Geometric Mean Error is defined as:
+
+![gmean]
+
+## [Area Under Curve (AUC)](https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc)
+
+* True Positive Rate (TPR) is a synonym for recall and is defined as follows:
+
+![tpr]
+
+* False Positive Rate (FPR) is defined as follows:
+
+![fpr]
+ 
+[precision]: https://chart.apis.google.com/chart?cht=tx&chl=Precision=\frac{TP}{TP%2BFP}
+[recall]: https://chart.apis.google.com/chart?cht=tx&chl=Recall=\frac{TP}{TP%2BFN}
+[f1]: https://chart.apis.google.com/chart?cht=tx&chl=F_1=2\cdot{}\frac{Precision\cdot{}Recall}{Precision%2BRecall}=2\cdot\frac{2\cdot{}TP}{2\cdot{}TP%2BFP%2BFN}
+
+[gmean]: https://chart.apis.google.com/chart?cht=tx&chl=\epsilon_{gm}=1-\sqrt{TPR\cdot{}TNR}
+
+[tpr]: https://chart.apis.google.com/chart?cht=tx&chl=TPR=\frac{TP}{TP%2BFN}
+[fpr]: https://chart.apis.google.com/chart?cht=tx&chl=FPR=\frac{FP}{FP%2BTN}
