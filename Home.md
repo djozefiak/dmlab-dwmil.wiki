@@ -1,4 +1,4 @@
 # Table of Contents
-* [[Imbalanced data sets]]
+* [[Imbalanced streaming data sets]]
 * [[Competitors for DWMIL]]
-* [[Performance metrics for imbalanced data]]
+* [[Performance metrics for imbalanced streaming data sets]]
