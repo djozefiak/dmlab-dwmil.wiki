@@ -14,6 +14,10 @@
 
 ![gmean]
 
+* True Negative Rate (TNR) is a synonym for specificity and is defined as follows:
+
+![tnr]
+
 ## [Area Under Curve (AUC)](https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc)
 
 * True Positive Rate (TPR) is a synonym for recall and is defined as follows:
@@ -29,6 +33,8 @@
 [f1]: https://chart.apis.google.com/chart?cht=tx&chl=F_1=2\cdot{}\frac{Precision\cdot{}Recall}{Precision%2BRecall}=2\cdot\frac{2\cdot{}TP}{2\cdot{}TP%2BFP%2BFN}
 
 [gmean]: https://chart.apis.google.com/chart?cht=tx&chl=\epsilon_{gm}=1-\sqrt{TPR\cdot{}TNR}
+
+[tnr]: https://chart.apis.google.com/chart?cht=tx&chl=TNR=\frac{TN}{TN%2BFP}
 
 [tpr]: https://chart.apis.google.com/chart?cht=tx&chl=TPR=\frac{TP}{TP%2BFN}
 [fpr]: https://chart.apis.google.com/chart?cht=tx&chl=FPR=\frac{FP}{FP%2BTN}
