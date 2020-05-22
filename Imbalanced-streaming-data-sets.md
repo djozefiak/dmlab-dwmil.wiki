@@ -9,6 +9,6 @@
 * Checkerboard
 
 ## Further data sets
-* TODO
-* TODO
-* TODO
+* [...]
+* [...]
+* [...]
