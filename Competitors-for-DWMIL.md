@@ -1,10 +1,10 @@
-## Learn++.NIE (LPN)
+## Dynamic Weighted Majority (DWM)
 [...]
 
 ## Class-Based Ensemble for Class Evolution (CBCE)
 [...]
 
-## Dynamic Weighted Majority (DWM)
+## Learn++.NIE (LPN)
 [...]
 
 ## Recursive Ensemble Approach (REA)
