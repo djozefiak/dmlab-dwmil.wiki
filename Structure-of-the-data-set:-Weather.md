@@ -26,5 +26,5 @@
 * Minimum Temperature
 
 ## Classes
-* rain
-* no rain
+* Rain
+* No Rain
