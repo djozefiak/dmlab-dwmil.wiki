@@ -1,12 +1,12 @@
 ## Real world data sets
-* Weather
-* Electricity
+* **Weather**: contains the weather information of Bellevue in Nebraska over 50 years, each day can be classified as "rainy" or "not rainy"
+* **Electricity**: contains the changes of the electricity price according to the time and demand of New South Wales in Australia
 
 ## Synthetic data sets
-* Moving Gaussian
-* SEA
-* Hyper Plane
-* Checkerboard
+* **Moving Gaussian**: consists of two Gaussian distributed classes with identity co-variance and two dimensions
+* **SEA**: contains three attributes ranging from 0 to 10, only the first two attributes are related to the class, while the third attribute is treated as noise
+* **Hyper Plane**: contains gradually changing decision hyperplane concepts
+* **Checkerboard**: nonlinear XOR classification problem
 
 ## Further data sets
 * [...]
