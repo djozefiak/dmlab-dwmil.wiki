@@ -10,7 +10,8 @@
 
 ## Geometric Mean (G-Mean)
 * defined as the n-th root of the product of n numbers
-* Geometric Mean Error is defined as:
+
+## Geometric Mean Error
 
 ![gmean]
 
