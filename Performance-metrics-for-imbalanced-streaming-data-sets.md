@@ -29,7 +29,8 @@
 
 ## [Area Under Curve (AUC)](https://developers.google.com/machine-learning/crash-course/classification/roc-and-auc)
 
-[...]
+* an ROC curve is a graph showing the performance of a classification model by plotting **TPR** and **FPR**
+* AUC stands for "Area under the ROC Curve" and measures the two-dimensional area underneath the ROC curve from (0,0) to (1,1)
 
 [precision]: https://chart.apis.google.com/chart?cht=tx&chl=Precision=\frac{TP}{TP%2BFP}
 [recall]: https://chart.apis.google.com/chart?cht=tx&chl=Recall=\frac{TP}{TP%2BFN}
