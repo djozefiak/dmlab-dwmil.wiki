@@ -1,3 +1,4 @@
+## Summary 
 * the data set consists of 18,159 daily readings
 * every column is of the type **float** and can be summarized by its **mean**, **std**, **min** and **max**
 * there are no missing values present, the data set has already been preprocessed
