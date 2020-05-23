@@ -18,7 +18,7 @@
 ## Features: 8 daily weather measurements
 * Temperature (Fahrenheit)
 * Dew Point (Fahrenheit)
-* Sea Level Pressure (Millibar)
+* Sea Level Pressure (Millibar/hPa)
 * Visibility (Miles)
 * Average Wind Speed (Knots)
 * Maximum Sustained Wind Speed (Knots)
