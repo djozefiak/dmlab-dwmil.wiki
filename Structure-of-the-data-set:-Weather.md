@@ -16,14 +16,14 @@
 * using rain as the class label yields the most balanced dataset
 
 ## Features: 8 daily weather measurements
-* Temperature
-* Dew Point
-* Sea Level Pressure
-* Visibility
-* Average Wind Speed
-* Maximum Sustained Wind Speed
-* Maximum Temperature
-* Minimum Temperature
+* Temperature (Fahrenheit)
+* Dew Point (Fahrenheit)
+* Sea Level Pressure (Bar)
+* Visibility (Miles)
+* Average Wind Speed (Knots)
+* Maximum Sustained Wind Speed (Knots)
+* Maximum Temperature (Fahrenheit)
+* Minimum Temperature (Fahrenheit)
 
 ## Classes
 * Rain
