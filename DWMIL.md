@@ -1,4 +1,6 @@
-* on each data chunk ![\mathcal{D}(t)] at timestamp ![t], a new classifier ![H] is learned
+## Summary
+
+* on each data chunk ![Dt] at timestamp ![t], a new classifier ![H] is learned
 * the new classifier ![H] is merged with ![Ht1] to form the set ![Ht]
 * classifiers are associated with the vector of weights, denoted as ![w]
 * weights measure the importance of the classifiers in the set
@@ -6,7 +8,7 @@
 * the adjusted weight is given by ![wjt]
 * finally, new data ![x] is predicted with ![sign]
 
-[\mathcal{D}(t)]: https://chart.apis.google.com/chart?cht=tx&chl=\mathcal{D}(t)
+[Dt]: https://chart.apis.google.com/chart?cht=tx&chl=\mathcal{D}(t)
 [t]: https://chart.apis.google.com/chart?cht=tx&chl=t
 [H]: https://chart.apis.google.com/chart?cht=tx&chl=H
 [Ht1]: https://chart.apis.google.com/chart?cht=tx&chl=\mathcal{H}(t-1)
