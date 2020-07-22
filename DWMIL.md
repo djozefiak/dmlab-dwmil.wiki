@@ -11,7 +11,7 @@
 [H]: https://chart.apis.google.com/chart?cht=tx&chl=H
 [Ht1]: https://chart.apis.google.com/chart?cht=tx&chl=\mathcal{H}(t-1)
 [Ht]: https://chart.apis.google.com/chart?cht=tx&chl=\mathcal{H}(t)
-[w]: https://chart.apis.google.com/chart?cht=tx&chl=$w^{(t)}=[w_1^{(t)},{}...,w_m^{(t)}]^T$
+[w]: https://chart.apis.google.com/chart?cht=tx&chl=$w^{(t)}=[w_1^{(t)},...,w_m^{(t)}]^T$
 [wj]: https://chart.apis.google.com/chart?cht=tx&chl=w_j^{(t)}
 [Hj]: https://chart.apis.google.com/chart?cht=tx&chl=H_j^{(t)}
 [wjt]: https://chart.apis.google.com/chart?cht=tx&chl=w_j^{(t)}=(1-\epsilon_j^{(t)})\cdot{}w_j^{(t-1)}
