@@ -7,5 +7,5 @@
 * [[Structure of the data set: Weather]]
 * [[Analysis of the data set: Weather]]
 
-## Part 2: Paper implementation
-[...]
+## Part 2: Method explanation
+* [[DWMIL]]
