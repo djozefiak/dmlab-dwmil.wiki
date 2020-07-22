@@ -1,5 +1,5 @@
-* on each data chunk ![d] at timestamp ![t], a new classifier $H$ is learned
-* the new classifier $H$ is merged with $\mathcal{H}(t-1)$ to form the set $\mathcal{H}(t)$
+* on each data chunk ![d] at timestamp ![t], a new classifier ![H] is learned
+* the new classifier ![H] is merged with ![\mathcal{H}(t-1)] to form the set ![\mathcal{H}(t)]
 * classifiers are associated with the vector of weights, denoted as $w^{(t)} = [w_1^{(t)}, ... ,w_m^{(t)}]^T$
 * weights measure the importance of the classifiers in the set
 * a weight $w_j^{(t)}$ for classifier $H_j^{(t)}$ is reduced on each timestamp
@@ -8,3 +8,6 @@
 
 [d]: https://chart.apis.google.com/chart?cht=tx&chl=\mathcal{D}(t)
 [t]: https://chart.apis.google.com/chart?cht=tx&chl=t
+[H]: https://chart.apis.google.com/chart?cht=tx&chl=H
+[\mathcal{H}(t-1)]: https://chart.apis.google.com/chart?cht=tx&chl=\mathcal{H}(t-1)
+[\mathcal{H}(t)]: https://chart.apis.google.com/chart?cht=tx&chl=\mathcal{H}(t)
